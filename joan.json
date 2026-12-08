@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "name": "Joan",
+ "party": {
+  "name": "Party 2",
+  "date": "2027-03-19",
+  "guess": true,
+  "promo": 6
+ },
+ "top": [
+  {
+   "text": "Ask Joshi for date and venue options before the break",
+   "project": "Date, venue and lineup",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  },
+  {
+   "text": "Lock the emotional core",
+   "project": "Brand story",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  },
+  {
+   "text": "Moodboard",
+   "project": "Art direction",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  },
+  {
+   "text": "Plan the boss quests",
+   "project": "Campaign Concept",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  },
+  {
+   "text": "Design the sticker",
+   "project": "QR stickers",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  },
+  {
+   "text": "Ask Jaelo for lineup ideas",
+   "project": "Date, venue and lineup",
+   "prio": 2,
+   "now": false,
+   "from": ""
+  }
+ ],
+ "done": 3,
+ "total": 26,
+ "recent": [
+  1796733041338,
+  1796608541535,
+  1796608538004
+ ],
+ "at": 1796749203830
+}
